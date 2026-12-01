@@ -1,15 +1,21 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
 :root {
-  --display-small: 2.25rem; /* 36px */
-  --body-large: 1rem; /* 16px */
-  --space-xs: 0.75em; /* 12px */
-  --space-s: 1.5em; /* 24px */
-  --space-m: 3em; /* 48px */
-  --space-l: 4.5em; /* 72px */
+  --display-small: 2.25rem;
+  --body-large: 1rem;
+  --space-xs: 0.75em;
+  --space-s: 1.5em;
+  --space-m: 3em;
+  --space-l: 4.5em;
+
+  font-family: "Poppins", serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 * {
-  font-family: "Poppins", serif;
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -32,12 +38,8 @@ p, a, button, label, input, span, div {
   font-size: var(--body-large);
 }
 
-.footer {
-  position: absolute;
-  left: var(--space-xs);
-  right: var(--space-xs);
-  bottom: var(--space-xs);
-  text-align: right;
+#root {
+  min-height: calc(100vh - var(--space-s) - var(--space-l));
 }
 
 @media only screen and (min-width: 768px) {

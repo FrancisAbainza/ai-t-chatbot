@@ -1,0 +1,141 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: var(--display-small);
+}
+
+.main {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding-top: var(--space-s);
+}
+
+.chatbot {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid #3f3f3f;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 37.5em;
+  height: 31.25em;
+}
+
+.chat-window {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding: var(--space-s);
+  overflow-y: auto;
+}
+
+.chat-window::-webkit-scrollbar {
+  width: 10px;
+}
+
+.chat-window::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.chat-window::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.chat-window::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.message {
+  border-radius: 12px;
+  padding: var(--space-xs);
+  max-width: 90%;
+}
+
+.message pre {
+  border: 2px solid #3f3f3f;
+  border-radius: 12px;
+  white-space: pre-wrap;
+  overflow-x: auto;
+  max-width: 100%;
+  padding: var(--space-xs);
+}
+
+.message > * {
+  color: inherit;
+}
+
+.message ul,
+.message ol {
+  list-style-position: inside;
+}
+
+.message li ul,
+.message li ol {
+  margin-left: 20px;
+}
+
+.message li > p {
+  display: inline;
+}
+
+.input-container {
+  display: flex;
+  border-top: 2px solid #3f3f3f;
+  border-top-right-radius: 12px;
+}
+
+.chat-input {
+  flex: 1;
+  outline: none;
+  border: none;
+  padding: var(--space-xs);
+  min-width: 0;
+  background-color: transparent;
+}
+
+.send-button {
+  border: none;
+  border-radius: 12px;
+  padding: var(--space-xs);
+  background-color: white;
+  color: black;
+  cursor: pointer;
+}
+
+.send-button:hover {
+  background-color: rgb(219, 219, 219);
+}
+
+.loading-indicator {
+  display: flex;
+  gap: 6px;
+  align-self: flex-start;
+  border-radius: 12px;
+  padding: var(--space-xs);
+  background-color: #1d1d1d;
+}
+
+.loading-dot {
+  display: block;
+  background-color: #3f3f3f;
+  border-radius: 50%;
+  width: 6px;
+  height: 6px;
+}
+
+.footer {
+  position: absolute;
+  left: var(--space-xs);
+  right: var(--space-xs);
+  bottom: var(--space-xs);
+  text-align: right;
+}
