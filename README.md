@@ -11,5 +11,6 @@ Submitted by:
 
 It was made using the following technologies:
 1. ReactJS
-2. NextJS
-3. OpenAI API
+2. ExpressJS
+3. Vercel AI SDK
+4. OpenAI API
